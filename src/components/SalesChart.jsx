@@ -25,7 +25,7 @@ export default function SalesChart({ sales }) {
                 style={{ height: `${Math.max((day.total / max) * 100, day.total ? 6 : 0)}%` }}
               />
             </div>
-            <span className="chart-label">{day.label.slice(0, 3)}</span>
+            <span className="chart-label">{day.short}</span>
           </div>
         ))}
       </div>
